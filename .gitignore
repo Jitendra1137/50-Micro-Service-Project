@@ -1,0 +1,16 @@
+.env
+*.env
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+target/
+.idea/
+.vscode/
+.run/
+node_modules/
+*.class
+
+# Interactive architecture page is kept private (only the static PNGs are published)
+docs/architecture/*.html
